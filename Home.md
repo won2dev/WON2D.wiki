@@ -7,10 +7,10 @@
 <br>
 <pre>                          <b>Game genre: </b>          <i><b>RPG</b>(Will be in the future), <b>Fighting</b>, <b>Action</b></i></pre>
 <pre><b>Collection of personal data of users: </b>          <i>False (Only nicknames)</i></pre>
-<pre>                    <b>In-app purchases: </b>          <i>False</i></pre>
-<pre>                   <b>Out-app purchases: </b>          <i>False</i></pre>
+<pre>                    <b>In-app purchases: </b>          <i>False (Possibly in the future)</i></pre>
+<pre>                   <b>Out-app purchases: </b>          <i>False (Possibly in the future)</i></pre>
 <pre>                         <b>Advertising: </b>          <i>True</i></pre>
-<pre>                            <b>Language: </b>          <i>Ru/En</i></pre>
+<pre>                            <b>Language: </b>          <i>Ru / En</i></pre>
 
 
 <h2>Basic hardware requirements: </h2>
