@@ -1,9 +1,9 @@
 ## #Introduction
 
-Thank you for downloading the Electrician mobile app. We are committed to protecting you personal information and your right to privacy. If you have any questions or concerns about this privacy notice or our practices with regard to your personal information, please reach out to us at appforelectrician@gmail.com.
+Thank you for downloading the _________________ app. We are committed to protecting you personal information and your right to privacy. If you have any questions or concerns about this privacy notice or our practices with regard to your personal information, please reach out to us at ___________________.
 
 This privacy notice describes how we might use your information if you:
-- Download and use our mobile application - Electrician
+- Download and use our mobile application - __________________
 - Engage with us in other related was - including any sales, marketing, or events
 
 ## #What Information Do We Collect?
@@ -26,4 +26,4 @@ We will update this notice as necessary to stay compliant with relevant laws.
 
 ## #How Can You Contact Us About This Notice?
 
-Email us at appforelectrician@gmail.com
+Email us at ______________________________________________
