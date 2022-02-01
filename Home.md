@@ -4,6 +4,8 @@
 <div><i>This is a 2D game with non-standard and realistic combat mechanics that can be played on both PC and mobile devices.</i></div>
 <div><i>The game has several game modes, such as <b>demo</b>, <b>labyrinths</b> 2d and 3d, <b>pvp one IP</b><i>(Fights with each other from one device)</i>, <b>pvp</b><i>(Fights with each other over the Internet)</i>, <b>pvp virtual</b><i>(Battle of algorithms of real players)</i>, <b>WON</b><i>(RPG)</i> and others. At the moment there is only a demo mode in which the player goes through the battles linearly. This mode is needed for a more successful search for game bugs and game mechanics. All other game modes are under development.</i></div>
 
+Edit page
+
 <br>
 <pre>                          <b>Game genre: </b>          <i><b>RPG</b>(Will be in the future), <b>Fighting</b>, <b>Action</b></i></pre>
 <pre><b>Collection of personal data of users: </b>          <i>False (Only nicknames)</i></pre>
