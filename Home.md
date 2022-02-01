@@ -2,7 +2,7 @@
 
 <h2>WON2D (Way of Ninja 2D):</h2>
 <div><i>2D game with non-standard and realistic combat mechanics that can be played on both PC and mobile devices.</i></div>
-<div><i>WON2D has several game modes:<b>demo</b>, <b>labyrinths</b> 2d and 3d, <b>pvp one IP</b><i>(Fights with each other from one device)</i>, <b>pvp</b><i>(Fights with each other over the Internet)</i>, <b>pvp virtual</b><i>(Battle of algorithms of real players)</i>, <b>WON</b><i>(RPG)</i> and others. At the moment there is only a demo mode in which the player goes through the battles linearly. This mode is needed for a more successful search for game bugs and game mechanics. All other game modes are under development.</i></div>
+<div><i>WON2D has several game modes:<b>demo</b>, <b>labyrinths</b> 2d and 3d, <b>pvp one IP</b><i>(Fights with each other from one device)</i>, <b>pvp</b><i>(Fights with each other over the Internet)</i>, <b>player vs. player virtual</b><i>(Battle of algorithms of real players)</i>, <b>WON</b><i>(RPG)</i> and others. At the moment there is only a demo mode where players go through battles linearly. This mode is needed for a more successful search for game bugs and game mechanics.</i></div>
 
 <br>
 <pre>                          <b>Game genre: </b>          <i><b>RPG</b>(Will be in the future), <b>Fighting</b>, <b>Action</b></i></pre>
@@ -31,7 +31,7 @@
 </div>
 
 # Questions and Support
-<h2><i>Contact with suggestions or questions. If you find a bug in the game, also write, otherwise I won’t know what needs to be fixed. Because I'm the only one on the team...</i></h2>
+<h2><i>Contact with suggestions, questions, report bugs.</i></h2>
 <pre><b>WhatsApp && Viber && Telegram:</b> +7 925 644 29 66</pre>
 <pre>              <b>Social networks: </b><a href="https://www.facebook.com/gllleeeb/">Facebook</a>   <a href="https://vk.com/id217714063">Vkontakte</a>   <a href="https://www.instagram.com/invizzzy/">Instagram</a></pre>
 <pre>                         <b>Site:</b> <a href="won2d.com">won2d.com</a> <i>(Will be on this domain)</i></pre>
