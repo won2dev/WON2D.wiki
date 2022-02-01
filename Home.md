@@ -34,5 +34,5 @@
 <h2><i>Contact with suggestions, questions, report bugs.</i></h2>
 <pre><b>WhatsApp && Viber && Telegram:</b> +7 925 644 29 66</pre>
 <pre>              <b>Social networks: </b><a href="https://www.facebook.com/gllleeeb/">Facebook</a>   <a href="https://vk.com/id217714063">Vkontakte</a>   <a href="https://www.instagram.com/invizzzy/">Instagram</a></pre>
-<pre>                         <b>Site:</b> <a href="won2d.com">won2d.com</a> <i>(Will be on this domain)</i></pre>
+<pre>                         <b>Site:</b> <a href="https://won2d.com">won2d.com</a> <i>(Will be on this domain)</i></pre>
 <pre>                        <b>Email:</b> won2dev@gmail.com</pre>
