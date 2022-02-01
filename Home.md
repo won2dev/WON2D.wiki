@@ -1,4 +1,4 @@
-# Welcome to the WON2D wiki!
+## # Welcome to the WON2D wiki!
 
 <h2>WON2D (Way of Ninja 2D):</h2>
 <div><i>This is a 2D game with non-standard and realistic combat mechanics that can be played on both PC and mobile devices.</i></div>
